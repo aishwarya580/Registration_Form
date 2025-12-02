@@ -1,0 +1,21 @@
+
+/* Simple, clean form styling */
+:root{ --bg:#f5f7fb; --card:#fff; --accent:#2b7cff; --muted:#666; }
+*{box-sizing:border-box;font-family:Inter,Segoe UI,Arial,sans-serif}
+body{background:var(--bg); margin:0; padding:32px; color:#222}
+.container{max-width:760px;margin:0 auto;background:var(--card);padding:28px;border-radius:12px;box-shadow:0 6px 20px rgba(20,30,50,0.08)}
+h1{margin:0 0 18px;font-size:22px}
+.row{display:block;margin-bottom:14px}
+label{display:block;margin-bottom:6px;font-weight:600;color:#111}
+input[type="text"],input[type="email"],input[type="tel"],select,textarea{
+  width:100%;padding:10px;border-radius:8px;border:1px solid #d6dbe8;font-size:14px;
+}
+.checkboxes label{display:inline-block;margin-right:12px;font-weight:500}
+button{background:var(--accent);color:#fff;padding:10px 14px;border:none;border-radius:10px;font-weight:700;cursor:pointer}
+button[type="button"]{background:#6c757d;margin-left:8px}
+#message{margin-top:12px;font-size:14px;color:var(--muted)}
+.error{border-color:#ff6b6b !important; box-shadow:0 0 0 3px rgba(255,107,107,0.08)}
+.successMsg{color:green;font-weight:700}
+.outputCard{border:1px solid #e6eefc;background:#fbfeff;padding:14px;border-radius:8px;margin-top:12px}
+.kv{display:flex;gap:8px;padding:6px 0}
+.kv b{width:160px}
